@@ -1,0 +1,11 @@
+{
+  "name": "harbour-acceptance-fixture",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Tiny zero-dependency HTTP app — the real-network GitHub git-install target for the Harbour OS acceptance suite (HAR-645). Do not add dependencies; the install gate relies on a fast, hermetic-free npm install.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
